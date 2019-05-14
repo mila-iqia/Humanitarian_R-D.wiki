@@ -1,4 +1,5 @@
 Copy of _Infos MILA_ email content:
+
 Welcome to MILA. Here are some links to internal documentation and services:
 - [mila intranet](http://intranet.mila.quebec)
 - [Computer tips](http://compute.mila.quebec)
