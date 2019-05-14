@@ -11,4 +11,5 @@ Links to interesting papers on the craft of research:
 
 Also link to the [bibfile with references](https://github.com/mila-iqia/Humanitarian_R-D/blob/master/references/references-know-how-research.bib).
 
-\* [from Kris Sankaran presentation](https://github.com/mila-iqia/Humanitarian_R-D/blob/master/presentations/Notes%20on%20Research.odp)
+\* [from Kris Sankaran presentation](https://docs.google.com/presentation/d/1L0tVsiB9D5s-pUXoP8POB0m30g0s0atdJEVZgW8ahN4/edit#slide=id.g51631dd522_1_185)
+([github](https://github.com/mila-iqia/Humanitarian_R-D/blob/master/presentations/Notes%20on%20Research.odp))
