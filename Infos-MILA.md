@@ -9,7 +9,7 @@ Welcome to MILA. Here are some links to internal documentation and services:
 - [Reading groups](http://readinggroups.mila.quebec)
 - [Overleaf](https://www.overleaf.com/edu/mila)
 - [Technical support](https://sites.google.com/a/lisa.iro.umontreal.ca/lisainfo/getting-started/procedure-for-technical-support) send an email to helpdesk@mila.quebec
-- [Bluejeans](https://mila.bluejeans.com) vidéoconférence / teleconference (Sign-in with Google @mila.quebec)
+- [Bluejeans](https://mila.bluejeans.com) teleconference (Sign-in with Google @mila.quebec)
 - [MILA Calendar](https://sites.google.com/a/lisa.iro.umontreal.ca/lisainfo/calendar-lisa)
-- [Contacts](https://sites.google.com/a/lisa.iro.umontreal.ca/lisainfo/getting-started/student-list) - (Ajouter photos / Add picture)
+- [Contacts](https://sites.google.com/a/lisa.iro.umontreal.ca/lisainfo/getting-started/student-list) - (Add picture)
 - [mila.quebec profile creation](https://docs.google.com/document/edit?hgd=1&id=1AdYdrHYZtigY_Aog5ZEWErEGoH7oWxh1q1H_4_ARBoI)
