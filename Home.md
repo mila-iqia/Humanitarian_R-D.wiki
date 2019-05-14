@@ -7,4 +7,5 @@ Goals:
 - consistency across Humanitarian AI internships
 
 List of current Wiki Pages:
+- [Infos MILA](Infos-MILA)
 - [Python Good Practises](Python---Good-Practises)
