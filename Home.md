@@ -7,4 +7,4 @@ Goals:
 - consistency across Humanitarian AI internships
 
 List of current Wiki Pages:
-- [Python Good Practises](Python--Good-Practises)
+- [Python Good Practises](Python-Good-Practises)
