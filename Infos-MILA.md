@@ -13,3 +13,4 @@ Welcome to MILA. Here are some links to internal documentation and services:
 - [MILA Calendar](https://sites.google.com/a/lisa.iro.umontreal.ca/lisainfo/calendar-lisa)
 - [Contacts](https://sites.google.com/a/lisa.iro.umontreal.ca/lisainfo/getting-started/student-list) - (Add picture)
 - [mila.quebec profile creation](https://docs.google.com/document/edit?hgd=1&id=1AdYdrHYZtigY_Aog5ZEWErEGoH7oWxh1q1H_4_ARBoI)
+- [Rooms reservation Robin](https://dashboard.robinpowered.com/mila-reservation/)
