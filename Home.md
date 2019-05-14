@@ -8,4 +8,5 @@ Goals:
 
 List of current Wiki Pages:
 - [Infos MILA](Infos-MILA)
+- [Know-How Research](Know-How-Research)
 - [Python Good Practises](Python---Good-Practises)
