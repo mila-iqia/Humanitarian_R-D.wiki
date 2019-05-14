@@ -2,6 +2,6 @@
 - Resources:
   - [Demo to U-Net Visualization](https://adrijanik.github.io/unet-vis/)
 - People:
-  - [Adrianna Janik](ada.janik@gmail.com)
-  - [Kris Sankaran](sankaran.kris@gmail.com)
+  - Adrianna Janik
+  - Kris Sankaran
 - Status:
