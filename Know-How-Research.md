@@ -7,6 +7,8 @@ Links to interesting papers on the craft of research:
 - [On worthwhile problems by Richard P. Feynman](http://www.lettersofnote.com/2015/10/do-not-remain-nameless-to-yourself.html)*
 - [You and Your Research by Richard Hamming](https://www.cs.virginia.edu/~robins/YouAndYourResearch.html)*
 - [Advice For Graduate Students in Statistics by Michael Steele](http://www-stat.wharton.upenn.edu/~steele/Rants/AdviceGS.html)*
+
+
 Also link to the bibfile with references.
 
-* [from Kris Sankaran presentation]()
+\* [from Kris Sankaran presentation]()
