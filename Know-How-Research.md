@@ -9,6 +9,6 @@ Links to interesting papers on the craft of research:
 - [Advice For Graduate Students in Statistics by Michael Steele](http://www-stat.wharton.upenn.edu/~steele/Rants/AdviceGS.html)*
 
 
-Also link to the bibfile with references.
+Also link to the [bibfile with references](https://github.com/mila-iqia/Humanitarian_R-D/blob/master/references/references-know-how-research.bib).
 
 \* [from Kris Sankaran presentation]()
