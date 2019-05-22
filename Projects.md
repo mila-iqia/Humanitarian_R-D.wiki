@@ -1,6 +1,6 @@
 List of on-going projects:
 - [Remote Sensing]()
-- [Biasly AI]()
+- [Biasly AI](https://sites.google.com/view/biaslyai)
 - [Interactivity in Data Collection]()
 - [Interpretability](https://github.com/mila-iqia/Humanitarian_R-D/wiki/Interpretability-(Project))
 - ...
