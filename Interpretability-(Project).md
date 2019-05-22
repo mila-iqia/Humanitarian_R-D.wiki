@@ -1,7 +1,9 @@
 - Description:
+ - Initial idea was to develop interpretability methods for semantic segmentation in remote sensing. 
 - Resources:
   - [Demo to U-Net Visualization](https://adrijanik.github.io/unet-vis/)
 - People:
   - Adrianna Janik
   - Kris Sankaran
 - Status:
+  - Working on concept discovery methods for TCAV.
