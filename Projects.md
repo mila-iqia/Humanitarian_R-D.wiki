@@ -5,10 +5,11 @@ List of on-going projects:
 - [Interpretability](https://github.com/mila-iqia/Humanitarian_R-D/wiki/Interpretability-(Project))
 - [Meta-Learning for Generalisation in Segmentation Models](https://github.com/mila-iqia/Humanitarian_R-D/wiki/Meta-Learning-for-Generalisation-in-Segmentation-Models)
 
+
+
+
 Note:
-
 **If your project is not included or reference to its page is missing, please add it as a Wiki page and put reference here.**
-
 Structure Proposal:
 - Description:
 - Resources:
