@@ -8,8 +8,11 @@ List of on-going projects:
 
 
 
+
 Note:
+
 **If your project is not included or reference to its page is missing, please add it as a Wiki page and put reference here.**
+
 Structure Proposal:
 - Description:
 - Resources:
