@@ -1,9 +1,9 @@
 List of on-going projects:
 - [Remote Sensing]()
 - [Biasly AI](https://sites.google.com/view/biaslyai)
-- [Interactivity in Data Collection]()
+- [Interactive Segmentation for Disaster Relief Mapping](https://github.com/mila-iqia/Humanitarian_R-D/wiki/interactive_segmentation)
 - [Interpretability](https://github.com/mila-iqia/Humanitarian_R-D/wiki/Interpretability-(Project))
-- ...
+- [Meta-Learning for Generalisation in Segmentation Models](https://github.com/mila-iqia/Humanitarian_R-D/wiki/meta_rs)
 
 Note:
 
