@@ -2,7 +2,7 @@
 
 - Resources:
   - [Github Repo](https://github.com/krisrs1128/map_hci)
-  - [Draft Paper]
+  - [Draft Paper](https://www.overleaf.com/project/5cd06f9dcbf16a1a956f7a65)
 
 
 - People:
