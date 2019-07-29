@@ -7,7 +7,7 @@ Goals:
 - Consistency across Humanitarian AI internships.
 
 List of current Wiki Pages:
-- [Infos MILA](https://github.com/mila-iqia/Humanitarian_R-D/wiki/Infos-MILA)
-- [Know-How Research](https://github.com/mila-iqia/Humanitarian_R-D/wiki/Know-How-Research)
-- [Python Good Practises](https://github.com/mila-iqia/Humanitarian_R-D/wiki/Python---Good-Practises)
+- [General Mila Information](https://github.com/mila-iqia/Humanitarian_R-D/wiki/Infos-MILA)
+- [How to do Research](https://github.com/mila-iqia/Humanitarian_R-D/wiki/Know-How-Research)
+- [Python Good Practices](https://github.com/mila-iqia/Humanitarian_R-D/wiki/Python---Good-Practices)
 - [Projects](https://github.com/mila-iqia/Humanitarian_R-D/wiki/Projects)
